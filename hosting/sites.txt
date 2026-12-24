@@ -1,0 +1,4 @@
+# Which GitHub project goes to which site folder on the hosting. One per line: project folder
+# Only bobperyea-spec projects, and only site folders that already exist on the hosting.
+bnbperyea-site bnbperyea.com
+omnilibrary-site omnilibrary.world
