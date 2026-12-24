@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <title>The Library</title>
-<link rel="stylesheet" href="library.css?v=26">
-<link rel="stylesheet" href="hall.css?v=26">
-<link rel="stylesheet" href="gate.css?v=26">
+<link rel="stylesheet" href="library.css?v=27">
+<link rel="stylesheet" href="hall.css?v=27">
+<link rel="stylesheet" href="gate.css?v=27">
 </head>
 <body>
 <div id="gate" hidden>
-  <div class="gate-stage"><div class="gate-wall"></div><div class="gate-body"><img class="gate-leaf left" src="gate/door-left.webp?v=26" alt=""><img class="gate-leaf right" src="gate/door-right.webp?v=26" alt=""><img class="gate-side left" src="gate/wall-left.webp?v=26" alt=""><img class="gate-side right" src="gate/wall-right.webp?v=26" alt=""><img class="gate-frame" src="gate/gate-frame.webp?v=26" alt=""><i class="gate-fire left"></i><i class="gate-fire right"></i></div></div>
+  <div class="gate-stage"><div class="gate-wall"></div><div class="gate-body"><img class="gate-leaf left" src="gate/door-left.webp?v=27" alt=""><img class="gate-leaf right" src="gate/door-right.webp?v=27" alt=""><img class="gate-side left" src="gate/wall-left.webp?v=27" alt=""><img class="gate-side right" src="gate/wall-right.webp?v=27" alt=""><img class="gate-frame" src="gate/gate-frame.webp?v=27" alt=""><i class="gate-fire left"></i><i class="gate-fire right"></i></div></div>
   <button type="button" id="gateOpen">Open the doors</button>
 </div>
 <section id="hall" aria-label="Front hall">
@@ -36,6 +36,10 @@
   </div>
   <div class="hall-map" hidden></div>
   <div class="hall-room" hidden></div>
+  <footer class="hall-credits" style="padding:18px 20px 22px;background:#1d0f06;color:#e8d9b8;font:16px/1.5 Georgia,serif;text-align:center"><div style="max-width:860px;margin:0 auto">
+  <p style="margin:0 0 8px"><strong>A big thank you to</strong> <a href="https://openlibrary.org/" rel="noopener" target="_blank" style="color:inherit">Open Library</a> and the <a href="https://archive.org/" rel="noopener" target="_blank" style="color:inherit">Internet Archive</a>, which runs it, for book covers and catalog details; <a href="https://books.google.com/" rel="noopener" target="_blank" style="color:inherit">Google Books</a> for the previews; and <a href="https://www.gutenberg.org/" rel="noopener" target="_blank" style="color:inherit">Project Gutenberg</a> for the free books.</p>
+  <p style="margin:0">Some sound effects via <a href="https://pixabay.com/" rel="noopener" target="_blank" style="color:inherit">Pixabay</a>. The front door picture was made with ChatGPT, inspired by Auguste Rodin's <em>The Gates of Hell</em>. The back cover descriptions were written for this library.</p>
+  </div></footer>
 </section>
 <a class="skip" href="#case">Skip to the shelves</a>
 <header class="top">
@@ -64,7 +68,8 @@
 <main id="case" class="bookcase" tabindex="-1" aria-describedby="howto"></main>
 
 <footer class="foot">
-  <p>Covers and catalog details come from <a href="https://openlibrary.org/" rel="noopener" target="_blank">Open Library</a>. Previews come from Google Books, and free copies from <a href="https://www.gutenberg.org/" rel="noopener" target="_blank">Project Gutenberg</a>. The back cover descriptions were written for this library.</p>
+  <p style="margin:0 0 8px"><strong>A big thank you to</strong> <a href="https://openlibrary.org/" rel="noopener" target="_blank" style="color:inherit">Open Library</a> and the <a href="https://archive.org/" rel="noopener" target="_blank" style="color:inherit">Internet Archive</a>, which runs it, for book covers and catalog details; <a href="https://books.google.com/" rel="noopener" target="_blank" style="color:inherit">Google Books</a> for the previews; and <a href="https://www.gutenberg.org/" rel="noopener" target="_blank" style="color:inherit">Project Gutenberg</a> for the free books.</p>
+  <p style="margin:0">Some sound effects via <a href="https://pixabay.com/" rel="noopener" target="_blank" style="color:inherit">Pixabay</a>. The front door picture was made with ChatGPT, inspired by Auguste Rodin's <em>The Gates of Hell</em>. The back cover descriptions were written for this library.</p>
 </footer>
 
 <dialog id="bookView" aria-labelledby="bvTitle">
@@ -122,9 +127,10 @@
   <button type="button" class="btn back" id="stackClose">Close</button>
 </dialog>
 
-<script src="search.js?v=26"></script>
-<script src="hall.js?v=26"></script>
-<script src="gate.js?v=26"></script>
-<script src="library.js?v=26"></script>
+<script src="search.js?v=27"></script>
+<script src="hall.js?v=27"></script>
+<script src="gate.js?v=27"></script>
+<script src="sounds.js?v=4"></script>
+<script src="library.js?v=27"></script>
 </body>
 </html>
